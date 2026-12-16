@@ -10,7 +10,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '8.7' }
       - name: Giải nén mã nguồn
-       run: unzip -o "ChongNhinTrom (1).zip" -d project
+        run: unzip -o ChongNhinTrom.zip -d project
       - name: Tải mô hình khuôn mặt
         run: |
           D=project/app/src/main/assets; mkdir -p $D
